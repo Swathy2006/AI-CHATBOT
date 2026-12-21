@@ -1,4 +1,4 @@
-# AI Developer Practice — Chatbot
+# SIMPLE AI — Chatbot
 
 Streamlit chatbot powered by Groq (`openai/gpt-oss-20b`).
 
